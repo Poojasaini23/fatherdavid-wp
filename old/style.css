@@ -1,0 +1,109 @@
+/* @override http://www.fatherdavidseasoning.com.php53-7.dfw1-1.websitetestlink.com/style.css */
+
+@charset "utf-8";
+/* CSS Document */
+
+body {
+ margin: 0 ;
+ background: #000 url(http://j12designs.com/inkwell/ZZ4299B241.jpg) no-repeat center top fixed;
+ color: #fff;
+	font-family: "Fauna One", Arial, Helvetica, Geneva, sans-serif;
+}
+
+.info {
+	text-align: left;
+}
+
+.text {
+	font: x-large "Fauna One", Arial, Helvetica, Geneva, sans-serif;
+}
+
+.price {
+	color: #f7bd00;
+	font: 40px "Fauna One", Arial, Helvetica, Geneva, sans-serif;
+	
+}
+
+
+.wrapper {
+ display:block;
+ width: 950px;
+ height: 460px;
+ border:#fff 3px solid;
+ background-image:url(images/1.jpg);
+ margin: 3% auto 0;
+ 
+}
+
+.wrapper2 {
+ display:block;
+ width: 950px;
+ height: 460px;
+ border:#fff 3px solid;
+ background-image:url(images/2.jpg);
+ margin: 3% auto 30px;
+ 
+}
+
+.text {
+	color:#fff;
+	
+}
+
+.logo {
+	display:block;
+	width: 164px;
+	height: 137px;
+	float: left;
+	margin-left: 50px;
+	background-image:url(images/father-logo.png);}
+	
+.content {
+	display:block;
+	width: 487px;
+	height: 460px;
+	float: right;
+	background-image:url(images/content-bg.png);
+
+}
+.content h4 {
+	text-align: left;
+	color: #fff;
+	font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+}
+.content h4 a {
+	color:#F1C548;
+	text-decoration:none;
+	font-family:"Fauna One", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+}
+.bottom {
+	background-image:url(images/background-quote.png);
+	background-repeat: repeat-x;
+	width: 950px;
+	height: 151px;
+	margin: 0 auto;
+	
+}
+.bottom p {
+	color: #fff;
+	font-size: 14px;
+	text-align: center;
+	line-height: 1.3em;
+	font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+	padding: 5px 15px 15px 15px;
+}
+
+.additives {
+	color: #fff;
+	font-weight: bold;
+	font-family:"Fauna One", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", ;
+	text-transform:uppercase;
+	font-size: 15px;
+}
+.footer {
+	display:block;
+	width: 950px;
+	height: 30px;
+	background-color: #000;
+	clear: both;
+}
